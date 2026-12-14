@@ -5,7 +5,7 @@
   "description": "Asynchronous bulk X (Twitter) verification API for NumberChecker.",
   "official_site": "https://numberchecker.ai",
   "landing_page": "https://numberchecker.ai/products/twitter-checker",
-  "canonical_docs": null,
+  "canonical_docs": "https://docs.numberchecker.ai/twitter-bulk-number-checker",
   "base_url": "https://api.numberchecker.ai",
   "auth": {
     "type": "api_key",
@@ -49,6 +49,5 @@
   "pricing_url": "https://numberchecker.ai/pricing",
   "maintainer": "NumberChecker",
   "license": "MIT",
-  "last_reviewed": "2026-10-30",
-  "documentation_status": "product_specific_hosted_guide_unavailable"
+  "last_reviewed": "2026-12-14"
 }
